@@ -1,0 +1,13 @@
+﻿
+@baseUrl = https://localhost:7121
+
+### Create Employee
+POST {{baseUrl}}/api/employees
+Content-Type: application/json
+
+{
+  "employeeId": "XYZ1003",
+  "name": "DEMO John Smith",
+  "department": "HR",
+  "email": "HR@example.com"
+}
